@@ -14,11 +14,14 @@
 
 <?php include_once '../_inc/header.php' ?>
 
-<img style="width: 100%;" src="fotky/img1.png">
+  <div class="container">
+    <img src="fotky/headr.jpg" alt="headr" class="uvod-img">
+    <p class="courgette-regular container-text ">Greetings, friend!</p>
+    <p class="container-text container-subtext courgette-regular">Your way to education - with us you will become much stronger, smarter, and better </p>
+  </div>
 
 <div class="greet">
-    <p class="courgette-regular">Greetings, friend!</p>
-    <p style="font-size: 40px;" class="courgette-regular">Some of our courses</p>
+    <p style="font-size: 55px; font-family: 'Courier New', Courier, monospace; " >Some of our courses</p>
 </div>
 
 <div class="gallery">
@@ -40,6 +43,26 @@
       </a>
       <p><strong>Berlin Culture Course</strong><br>Length: 6 weeks</p>
     </div>
+    <div class="gallery-item">
+      <a target="_blank" href="fotky/flag-of-italy.jpg">
+        <img src="fotky/Flag-of-Italy.jpg" alt="Berlin">
+      </a>
+      <p><strong>Italian Language Course</strong><br>Length: 13 weeks</p>
+      <p>Learn italian with our premium couches Ricardo Milos</p>
+    </div>
+    <div class="gallery-item">
+      <a target="_blank" href="fotky/berlin.jpg">
+        <img src="fotky/looxmaxx.jpg" alt="Berlin">
+      </a>
+      <p><strong>Looksmaxxing Course</strong><br>Length: 2 weeks</p>
+    </div><div class="gallery-item">
+      <a target="_blank" href="fotky/berlin.jpg">
+        <img src="fotky/patapim.jpg" alt="Berlin">
+      </a>
+      <p><strong>Italian Brainrot Course</strong><br>Length: 6 weeks</p>
+    </div>
+
+
 </div>
 
 <div class="aboutus">

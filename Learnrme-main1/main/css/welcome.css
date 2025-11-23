@@ -1,6 +1,6 @@
 html,
 body {
-  background-image: linear-gradient(to bottom, #acfadf 10%, #94add7, #e8ffce);
+  background: #f2f2f5;
   min-height: 100vh;
 }
 
@@ -11,57 +11,61 @@ body {
 }
 
 .greet {
-  margin-top: 100px;
   text-align: center;
+  margin: 80px 0 40px 0;
+  color: #222;
+}
+
+.greet p:first-child {
+  font-size: 32px;
+  opacity: 0.7;
+}
+
+.greet p:last-child {
+  font-size: 48px;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0,0,0,0.08);
 }
 
 footer {
   text-align: center;
   padding: 20px 0;
   font-size: 14px;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: #ffffff;
   color: #444;
-  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05);
+  border-top: 1px solid rgba(0,0,0,0.1);
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.05);
 }
 
 p {
   font-family: "Lato", sans-serif;
   font-weight: 400;
   line-height: 1.6;
-  color: #222;
+  color: #000000;
 }
 
 /* Gallery */
 
 div.gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
-}
-
-div.gallery-item {
-  margin: 5px;
-  border: 1px solid #ccc;
-  width: 180px;
-}
-
-div.gallery-item:hover {
-  border: 1px solid #777;
-}
-
-div.gallery {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  margin: 10xp;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 15px;
+  gap: 18px;
 }
 
 div.gallery-item {
   width: 200px;
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
-  background-color: #9bdaff;
+  background-color: #ffffff;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+div.gallery-item:hover {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
 }
 
 /* Navbar */
@@ -70,11 +74,13 @@ ul {
   list-style-type: none;
   margin: 0;
   padding: 10px 0;
-  background-color: #fff;
+  background-color: #ffffff;
   display: flex;
   justify-content: center;
   gap: 30px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  border-radius: 35px;
+  border: 1px solid rgba(0,0,0,0.05);
 }
 
 ul li a {
@@ -91,49 +97,23 @@ ul li a:hover {
 
 /* About Us */
 .aboutus {
-  max-width: 900px;
+  max-width: 850px;
   margin: 60px auto;
-  padding: 40px 30px;
-  text-align: justify;
-  line-height: 1.8;
-  font-size: 18px;
-  font-family: "Lato", sans-serif;
-  font-weight: 400;
-  color: #1e293b;
-
-  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  padding: 40px;
+  color: #222;
+  background: #ffffff;
   border-radius: 20px;
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15), 0 5px 15px rgba(0, 0, 0, 0.1);
-  border: 2px solid rgba(0, 0, 0, 0.05);
-
-  position: relative;
-  overflow: hidden;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.aboutus::before {
-  content: "";
-  position: absolute;
-  top: -50%;
-  left: -50%;
-  width: 200%;
-  height: 200%;
-  background: radial-gradient(
-    circle at center,
-    rgba(0, 149, 255, 0.192) 0%,
-    transparent 70%
-  );
-  transform: rotate(25deg);
-  pointer-events: none;
+  border: 1px solid rgba(0,0,0,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
 }
 
 .aboutus:hover {
-  transform: translateY(-5px) scale(1.02);
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2), 0 10px 20px rgba(0, 0, 0, 0.1);
+  transform: scale(1.01);
 }
 
 .aboutus strong {
-  color: #f93a13;
+  color: #ff4500;
   font-weight: 700;
 }
 
@@ -144,49 +124,44 @@ ul li a:hover {
 /* Top navigation bar */
 .topnav {
   overflow: hidden;
-  background-color: #e9e9e9;
-  border: #000000;
+  background-color: #ffffff;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
 }
 
 .topnav a {
   float: left;
   display: block;
-  color: black;
+  color: #222;
   text-align: center;
-  padding: 14px 16px;
+  padding: 12px 16px;
   text-decoration: none;
   font-size: 17px;
 }
 
-
 .topnav a:hover {
-  background-color: #bbb;
+  background-color: #eaeaea;
   color: black;
-   border-radius: 35px;
+  border-radius: 35px;
 }
-
 
 .topnav a.active {
-  background-color: #2196f3;
+  background-color: #0077b6;
   color: white;
-   border-radius: 35px;
+  border-radius: 35px;
 }
 
-ul{
-   border-radius: 35px;
-}
-
-/* Style the search box inside the navigation bar */
+/* Search box */
 .topnav input[type="text"] {
   float: right;
   padding: 6px;
-  border: none;
+  border: 1px solid rgba(0,0,0,0.2);
   margin-top: 8px;
   margin-right: 16px;
   font-size: 17px;
+  background: #fafafa;
 }
 
-/* When the screen is less than 600px wide, stack the links and the search field vertically instead of horizontally */
+/* Responsive */
 @media screen and (max-width: 600px) {
   .topnav a,
   .topnav input[type="text"] {
@@ -200,4 +175,31 @@ ul{
   .topnav input[type="text"] {
     border: 1px solid #000000;
   }
+}
+
+.container{
+  position: relative;
+  text-align: center;
+}
+
+.container-text{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  top: 150px;
+}
+
+.container-subtext{
+  position: absolute;
+  left: 50%;
+  top: 330px;
+  font-size: xx-large;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.uvod-img{
+  width: 100%;
+  max-height: 500px;
+  filter: blur(3.5px);
 }
