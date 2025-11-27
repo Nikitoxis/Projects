@@ -9,3 +9,6 @@ dostat sa do neho, moze pridavat komentare ku kurzu a
 hodnotit.
 Do obsahu sa uzivatel dostane iba do kurzov,
 kotre ma zakupene.
+
+vatvorit stranku registracie - prisposobit grafiku aj pre prihlasenie,
+ aby boli jednotne s hlavnou strankou, zmenit grit - dat vacsii, aby bola zrejma ponuka kurzov
