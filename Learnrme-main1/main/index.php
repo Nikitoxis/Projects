@@ -9,7 +9,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/style.css">
     
 </head>
 <body>
@@ -17,9 +16,10 @@
 
         <div class="topnav">
         <img class="icon" src="css/icons8-dollar-color/icons8-dollar-48.png" alt="milianer">
-        <a class="active" href="login.html">Log in</a>
         <a href="#about">FAQ</a>
-        <a href="welcome.html">Home</a>
+        <a href="welcome.php">Home</a>
+        <a class="active" href="login.php">Log in</a>
+        <a href="../reg/index.php" class="active">Registration</a>
         </div>
 
         <div class="menu-left"></div>

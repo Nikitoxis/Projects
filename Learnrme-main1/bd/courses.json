@@ -1,12 +1,137 @@
 [
   {
-    "id":1,
+    "id": 1,
     "name": "Frontend",
-    "title": "Frontend",
-    "filter": "frontend",
-    "main_avatar":"",
-    "files": ["HTML", "CSS", "JS"],
-    "episodes-url": [""]
-
+    "title": "Frontend Development",
+    "thumbnail": "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "description": "Learn to build responsive websites using HTML, CSS and JavaScript.",
+    "lessons": [
+      {
+        "id": 101,
+        "title": "HTML Basics",
+        "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg",
+        "content": "Intro to tags, elements, semantic structure, attributes and layout."
+      },
+      {
+        "id": 102,
+        "title": "CSS Fundamentals",
+        "url": "https://www.youtube.com/watch?v=1Rs2ND1ryYc",
+        "content": "Selectors, flexbox, visual styles, cascade and responsive layout."
+      },
+      {
+        "id": 103,
+        "title": "JavaScript Crash Course",
+        "url": "https://www.youtube.com/watch?v=PkZNo7MFNFg",
+        "content": "Variables, functions, events, loops and DOM basics."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Italian",
+    "title": "Italian Language Course",
+    "thumbnail": "https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "description": "Learn Italian vocabulary, basic phrases and real everyday communication.",
+    "lessons": [
+      {
+        "id": 201,
+        "title": "Alphabet and Pronunciation",
+        "url": "https://www.youtube.com/watch?v=CgSStmXPPno",
+        "content": "Italian alphabet, vowel sounds and pronunciation rules."
+      },
+      {
+        "id": 202,
+        "title": "Basic Phrases",
+        "url": "https://www.youtube.com/watch?v=9m2M8w8HkK8",
+        "content": "Greetings, simple dialogs, asking directions, coffee ordering."
+      },
+      {
+        "id": 203,
+        "title": "Food Vocabulary",
+        "url": "https://www.youtube.com/watch?v=EzsqqZ3cdsE",
+        "content": "Restaurant vocabulary, food terms and menu conversation."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Python",
+    "title": "Python Programming",
+    "thumbnail": "https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "description": "Learn Python fundamentals, functions, classes and practical examples.",
+    "lessons": [
+      {
+        "id": 301,
+        "title": "Python Basics",
+        "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+        "content": "Syntax, variables, types, lists and conditions."
+      },
+      {
+        "id": 302,
+        "title": "Functions and Classes",
+        "url": "https://www.youtube.com/watch?v=Ej_02ICOIgs",
+        "content": "How to use functions, objects and OOP concepts."
+      },
+      {
+        "id": 303,
+        "title": "Python Projects",
+        "url": "https://www.youtube.com/watch?v=65e9oTdfGos",
+        "content": "Create real Python applications step by step."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "UIUX",
+    "title": "UI / UX Design Basics",
+    "thumbnail": "https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "description": "Learn UI/UX fundamentals: usability, layouts, components and prototyping.",
+    "lessons": [
+      {
+        "id": 401,
+        "title": "What is UX?",
+        "url": "https://www.youtube.com/watch?v=9B1aEJp-0t8",
+        "content": "UX concepts, user research and understanding pain points."
+      },
+      {
+        "id": 402,
+        "title": "Wireframing",
+        "url": "https://www.youtube.com/watch?v=_K36Zu0GIY8",
+        "content": "Prototyping, user flow and creating low-fidelity layouts."
+      },
+      {
+        "id": 403,
+        "title": "Design Systems",
+        "url": "https://www.youtube.com/watch?v=R0jJp2gsZdw",
+        "content": "Building reusable UI components and visual rules."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Cyber",
+    "title": "Cybersecurity Basics",
+    "thumbnail": "https://images.pexels.com/photos/5380643/pexels-photo-5380643.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "description": "Learn cyber attacks, vulnerabilities and ethical hacking basics.",
+    "lessons": [
+      {
+        "id": 501,
+        "title": "Intro to Cybersecurity",
+        "url": "https://www.youtube.com/watch?v=inWWhr5tnEA",
+        "content": "What is cybersecurity, CIA model and types of threats."
+      },
+      {
+        "id": 502,
+        "title": "Network Attacks",
+        "url": "https://www.youtube.com/watch?v=3dKZJY2l3F8",
+        "content": "Man in the middle, sniffing, DDoS and basic vulnerabilities."
+      },
+      {
+        "id": 503,
+        "title": "Passwords & Cryptography",
+        "url": "https://www.youtube.com/watch?v=jhPWgQFyWCg",
+        "content": "Hashing, salting, brute force and cryptographic basics."
+      }
+    ]
   }
 ]
