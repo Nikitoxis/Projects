@@ -1,7 +1,7 @@
 async function readJson(url) {
-    const r=await fetch(url, {cache: 'no-store'});
+    const r = await fetch(url, { cache: 'no-store' });
     if (!r.ok) throw new Error(`Failed to fetch ${url}: ${r.status} ${r.statusText}`);
-    return  r.json();
+    return r.json();
 }
 
 let login_form = document.querySelector('.login-form');

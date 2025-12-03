@@ -30,4 +30,3 @@ file_put_contents($file, json_encode($data, JSON_PRETTY_PRINT));
 
 echo "Success";
 header('Location: ../../main/login.php');
-?>

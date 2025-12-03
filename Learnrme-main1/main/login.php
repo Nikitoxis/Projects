@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link href="https://fonts.googleapis.com/css2?family=Courgette&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
@@ -7,23 +8,24 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/login.css">
-    
+
 
 </head>
+
 <body>
-    <header>
+    <header class="header">
         <div class="topnav">
-        <img class="icon" src="css/icons8-dollar-color/icons8-dollar-48.png" alt="milianer">
-        <a href="welcome.php">Home</a>
-        <a href="#about">FAQ</a>
-        <a href="../reg/index.php" class="active">Registration</a>
-    </div>
+            <img class="icon" src="css/icons8-dollar-color/icons8-dollar-48.png" alt="milianer">
+            <a href="welcome.php">Home</a>
+            <a href="#about">FAQ</a>
+            <a href="../reg/index.php" class="active">Registration</a>
+        </div>
 
         <div class="menu-left"></div>
         <div class="menu-right"> <span class="name_user"></span></div>
 
     </header>
-    
+
     <h1 class="login_h1">Login Page</h1>
     <form class="login-form">
         <label for="username" class="username">Username:</label>
@@ -36,4 +38,5 @@
     </form>
     <script src="../js/main.js" type="module"></script>
 </body>
+
 </html>
