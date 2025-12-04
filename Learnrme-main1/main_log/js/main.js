@@ -1,10 +1,15 @@
-const nameElements = document.querySelector('.name_user');
-const logout = document.querySelector('.logout');
-if (nameElements)nameElements.textContent =localStorage.getItem('name') || '';
+const nameElement = document.querySelector('.name_user');
+const logoutBtn = document.querySelector('.logout');
 
-if( logout){
-    logout.addEventListener('click', (e) => {
-        localStorage.clear();        
-        window.location.href = '../../main/index.php';
+if (nameElement) {
+    const name = localStorage.getItem('name');
+    nameElement.textContent = name ?? '';
+}
+
+if (logoutBtn) {
+    logoutBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        localStorage.clear();
+        window.location.href = '/Projects/Learnrme-main1/main/index.php';
     });
 }

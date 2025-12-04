@@ -1,3 +1,5 @@
+<?php
+echo '
 <header>
   <div class="topnav">
     <ul>
@@ -11,5 +13,4 @@
     <a href="login.php"><img src="fotky/profile.png" height="45px" width="45px"></img></a>
 
   </div>
-</header>
-
+</header>';
