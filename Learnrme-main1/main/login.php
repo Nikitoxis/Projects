@@ -8,23 +8,26 @@
     <title>Document</title>
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/login.css">
-
+<link rel="stylesheet" href="css/welcome.css">
 
 </head>
 
 <body>
-    <header class="header">
-        <div class="topnav">
-            <img class="icon" src="css/icons8-dollar-color/icons8-dollar-48.png" alt="milianer">
-            <a href="welcome.php">Home</a>
-            <a href="#about">FAQ</a>
-            <a href="../reg/index.php" class="active">Registration</a>
-        </div>
+    <header>
+  <div class="topnav">
+    <ul>
+      <li><a href="index.php">Home</a></li>
+      <li><a href="courses.php">Courses</a></li>
+      <li><a href="about.php">About Us</a></li>
+      <li><a href="contact.php">Contact</a></li>
+      <li><a href="../reg/index.php">Registration</a></li>
+      
+    </ul>
 
-        <div class="menu-left"></div>
-        <div class="menu-right"> <span class="name_user"></span></div>
-
-    </header>
+    <input class="searchbar" type="text" placeholder="Search..">
+    <a href="login.php"><img src="fotky/profile.png" height="45px" width="45px"></img></a>
+  </div>
+</header>
 
     <h1 class="login_h1">Login Page</h1>
     <form class="login-form">

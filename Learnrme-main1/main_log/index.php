@@ -6,21 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/welcome.css">
 </head>
 
 <body>
-    <header>
+<header>
+  <div class="topnav">
+    <ul>
+      <li><a href="index.php">Home</a></li>
+      <li><a href="courses.php">Courses</a></li>
+      <li><a href="about.php">About Us</a></li>
+      <li><a href="contact.php">Contact</a></li>
+      <li>            <div class="menu-left"><a href="./js/main.js" class="logout">Logout</a></div></li>
+    </ul>
 
-        <div class="topnav">
-            <img class="icon" src="../main/css/icons8-dollar-color/icons8-dollar-48.png" alt="milianer">
-            <a href="#about">FAQ</a>
-            <a href="welcome.php">Home</a>
-            <div class="menu-left"><a href="" class="logout">Logout</a></div>
-            <div class="menu-right"> <span class="name_user"></span></div>
-        </div>
+    <input class="searchbar" type="text" placeholder="Search..">
+<img src="../main/fotky/profile.png" height="45px" width="45px"></img>
 
-
-    </header>
+  </div>
+</header>
 
     <main>
         <section class="video_block">
